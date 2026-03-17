@@ -19,7 +19,7 @@ namespace BibliotecaApp.Forms
     public partial class LibrosWindow : Window
     {
         BibliotecaService servicio = BibliotecaService.Instancia;
-        int idActual = 1;
+        int idLibro = 1;
 
 
         public LibrosWindow()
@@ -48,7 +48,7 @@ namespace BibliotecaApp.Forms
 
             Libro libro = new Libro
             {
-                Id = idActual++,
+                
                 Titulo = txtTitulo.Text,
                 Autor = txtAutor.Text,
                 Anio = anio,
@@ -63,6 +63,7 @@ namespace BibliotecaApp.Forms
             txtTitulo.Clear();
             txtAutor.Clear();
             txtAnio.Clear();
+            
         }
 
         private void EliminarLibro(object sender, RoutedEventArgs e)
@@ -99,13 +100,17 @@ namespace BibliotecaApp.Forms
         {
 
         }
+        private void txtID_TextChanged(object sender, TextChangedEventArgs e)
+        {
+
+        }
 
         private void tablaLibros_SelectionChanged(object sender, SelectionChangedEventArgs e)
         {
             if (tablaLibros.SelectedItem is Libro libroSeleccionado)
             {
                 txtTitulo.Text = libroSeleccionado.Titulo;
-                txtAutor.Text = libroSeleccionado.Autor;
+                txtAutor.Text = libroSeleccionado.Autor;                
                 txtAnio.Text = libroSeleccionado.Anio.ToString();
             }
         }

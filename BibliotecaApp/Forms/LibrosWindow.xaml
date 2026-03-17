@@ -21,9 +21,10 @@
                             FontSize="25"
                             FontWeight="ExtraBold"
                             Background="Azure"
-                            Margin="178,0,195,15" 
+                            Margin="168,0,195,15" 
                             Height="45" 
-                            RenderTransformOrigin="0.539,0.469"/>
+                            RenderTransformOrigin="0.539,0.469"
+                           Width="283"/>
 
                 <TextBlock Text="Título" 
                            RenderTransformOrigin="0.497,-0.875"/>
@@ -73,19 +74,25 @@
                            Height="159" Width="746">
 
                     <DataGrid.Columns>
+                        <DataGridTextColumn 
+                              Header="ID"
+                              Binding="{Binding ID}"/>
 
                         <DataGridTextColumn 
                             Header="Título"
+                            Binding="{Binding Titulo}"/>
+
+                        <DataGridTextColumn 
+                            Header="Autor"
                             Binding="{Binding Autor}"/>
 
-                        <DataGridTextColumn Header="Autor"
-                            Binding="{Binding Autor}"/>
-
-                        <DataGridTextColumn Header="Año"
+                        <DataGridTextColumn 
+                            Header="Año"
                             Binding="{Binding Anio}"/>
 
-                        <DataGridCheckBoxColumn Header="Disponible"
-                                Binding="{Binding Disponible}"/>
+                        <DataGridCheckBoxColumn 
+                            Header="Disponible"
+                            Binding="{Binding Disponible}"/>
 
                     </DataGrid.Columns>
 
