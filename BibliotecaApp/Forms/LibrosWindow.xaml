@@ -1,0 +1,109 @@
+﻿<Window x:Class="BibliotecaApp.Forms.LibrosWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BibliotecaApp.Forms"
+        mc:Ignorable="d"
+        Loaded="Window_Loaded"
+        Title="LibrosWindow" 
+        Background="DarkGray"
+        Height="450" 
+        Width="800">
+
+    <Grid>
+
+        <Grid Margin="25">
+
+            <StackPanel>
+
+                <TextBlock Text="ADMINISTRAR LIBROS"
+                            FontSize="25"
+                            FontWeight="ExtraBold"
+                            Background="Azure"
+                            Margin="178,0,195,15" 
+                            Height="45" 
+                            RenderTransformOrigin="0.539,0.469"/>
+
+                <TextBlock Text="Título" 
+                           RenderTransformOrigin="0.497,-0.875"/>
+                
+                <TextBox x:Name="txtTitulo" 
+                         Height="30" 
+                         Margin="0,5"/>
+
+                <TextBlock Text="Autor"/>
+                
+                <TextBox x:Name="txtAutor" 
+                             Height="30" 
+                             Margin="0,5"/>
+
+                <TextBlock Text="Año"/>
+                <TextBox x:Name="txtAnio"
+                           Height="30" 
+                           Margin="0,5"/>
+
+                <StackPanel Orientation="Horizontal" 
+                            Margin="0,10">
+
+                    <Button Content="Agregar"
+                        Width="75"
+                        Margin="2"
+                        Background="Azure"
+                        Click="AgregarLibro"/>
+
+                    <Button Content="Editar"
+                        Width="75"
+                        Margin="2"
+                        Background="Azure"
+                        Click="EditarLibro"/>
+
+
+                    <Button Content="Eliminar" 
+                            Background="Azure"
+                            Width="75"
+                            Margin="2"
+                        Click="EliminarLibro"/>
+                </StackPanel>
+
+
+                <DataGrid Name="tablaLibros"
+                           AutoGenerateColumns="False"
+                           IsReadOnly="True"
+                           Height="159" Width="746">
+
+                    <DataGrid.Columns>
+
+                        <DataGridTextColumn 
+                            Header="Título"
+                            Binding="{Binding Autor}"/>
+
+                        <DataGridTextColumn Header="Autor"
+                            Binding="{Binding Autor}"/>
+
+                        <DataGridTextColumn Header="Año"
+                            Binding="{Binding Anio}"/>
+
+                        <DataGridCheckBoxColumn Header="Disponible"
+                                Binding="{Binding Disponible}"/>
+
+                    </DataGrid.Columns>
+
+                </DataGrid>
+
+
+
+
+
+            </StackPanel>
+
+        </Grid>
+
+    </Grid>
+
+</Window>
+   
+    
+    
+
+            

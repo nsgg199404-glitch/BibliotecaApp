@@ -1,0 +1,80 @@
+﻿<Window x:Class="BibliotecaApp.Forms.EstadisticasWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BibliotecaApp.Forms"
+        xmlns:lvc="clr-namespace:LiveCharts.Wpf;assembly=LiveCharts.Wpf"
+        mc:Ignorable="d"
+       Background="DarkGray"
+        Height="450"
+        Width="800">
+
+    <Grid Margin="20">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- TITULO -->
+        <TextBlock Text="ESTADISTICAS DEL SISTEMA"
+               FontSize="22"
+               FontWeight="ExtraBold"
+               Background="Azure"
+               Height="40"
+               HorizontalAlignment="Center"
+               Padding="10"/>
+
+        <!-- TOTALES -->
+        <StackPanel Grid.Row="1"
+                Orientation="Horizontal"
+                HorizontalAlignment="Center"
+                Margin="0,10">
+
+            <TextBlock Name="txtTotalLibros"
+                   FontSize="16"
+                   Margin="20,0"/>
+
+            <TextBlock Name="txtTotalUsuarios"
+                   FontSize="16"
+                   Margin="20,0"/>
+
+            <TextBlock Name="txtTotalPrestamos"
+                   FontSize="16"
+                   Margin="20,0"/>
+
+        </StackPanel>
+
+        <!-- CONTENEDOR DE GRAFICOS -->
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            <!-- GRAFICO LIBROS -->
+            <Border Grid.Column="0"
+                Background="White"
+                CornerRadius="10"
+                Padding="10"
+                Margin="5">
+
+                <lvc:CartesianChart Name="graficoLibros"/>
+            </Border>
+
+            <!-- GRAFICO PRESTAMOS -->
+            <Border Grid.Column="1"
+                Background="White"
+                CornerRadius="10"
+                Padding="10"
+                Margin="5">
+
+                <lvc:CartesianChart Name="graficoPrestamos"/>
+            </Border>
+
+        </Grid>
+        </Grid>
+
+</Window>    
