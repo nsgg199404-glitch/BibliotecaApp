@@ -71,27 +71,28 @@
                 <DataGrid Name="tablaLibros"
                            AutoGenerateColumns="False"
                            IsReadOnly="True"
-                           Height="159" Width="746">
+                           Height="127" Width="764">
 
                     <DataGrid.Columns>
-                        <DataGridTextColumn 
-                              Header="ID"
-                              Binding="{Binding ID}"/>
-
+                        
                         <DataGridTextColumn 
                             Header="Título"
+                            Width="190"
                             Binding="{Binding Titulo}"/>
 
                         <DataGridTextColumn 
                             Header="Autor"
+                            Width="190"
                             Binding="{Binding Autor}"/>
 
                         <DataGridTextColumn 
                             Header="Año"
+                            Width="100"
                             Binding="{Binding Anio}"/>
 
                         <DataGridCheckBoxColumn 
                             Header="Disponible"
+                            Width="180"
                             Binding="{Binding Disponible}"/>
 
                     </DataGrid.Columns>

@@ -75,11 +75,11 @@
                                     
                 <DataGridTextColumn Header="Nombre"
                                     Binding="{Binding Nombre}"
-                                    Width="200"/>
+                                    Width="400"/>
                 
                 <DataGridTextColumn Header="Email" 
                                     Binding="{Binding Email}" 
-                                    Width="250"/>
+                                    Width="300"/>
                 
             </DataGrid.Columns>
 
